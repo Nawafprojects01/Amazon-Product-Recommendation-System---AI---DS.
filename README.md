@@ -14,9 +14,11 @@ The goal of this project is to design and implement a recommendation system that
 
 But beyond building the model, this project is designed to serve two audiences:
 
-Learners – Each section of the project is divided into step-by-step questions, with explanations of key concepts like collaborative filtering, matrix factorization, precision@k, and recall@k.
+Learners – Each section of the project is divided into a step-by-step guide, with explanations of key concepts like collaborative filtering, matrix factorization, precision@k, and recall@k.
 Experts & Practitioners – The project goes beyond basics by applying advanced methods like hyperparameter tuning, user-user vs. item-item similarity, and SVD-based matrix factorization, showing how performance improves with each iteration.
+
 ⚡ Why This Project?
+
 Provides a hands-on journey from rank-based recommendation to collaborative filtering and advanced matrix factorization.
 Bridges theory with practice by including concept explanations alongside code implementation.
 Useful for anyone—from students exploring recommender systems for the first time to professionals who want to revisit fundamentals and see practical workflows in action.
